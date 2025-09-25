@@ -12,7 +12,7 @@ export default function Home() {
         {/* Picture on the right */}
         <div className="absolute left-10">
           <Image
-            src="/tipu.jpg"   // ✅ must be inside /public folder
+            src="/myphoto.jpg"   // ✅ must be inside /public folder
             alt="Tipu Bhai"
             width={100}
             height={100}
